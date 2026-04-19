@@ -1,0 +1,32 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", serif;
+  
+  --color-primary: #1a365d;
+  --color-primary-light: #2c5282;
+  --color-gold: #d4af37;
+  --color-gold-light: #f6e05e;
+  --color-academic-bg: #f8fafc;
+}
+
+body {
+  @apply bg-academic-bg text-primary antialiased;
+}
+
+.school-gradient {
+  background: linear-gradient(135deg, var(--color-primary) 0%, #2a4365 100%);
+}
+
+.glass {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.heading-serif {
+  @apply font-serif italic;
+}
+
